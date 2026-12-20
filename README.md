@@ -1,5 +1,13 @@
 # Breaking New Ground
 
+## Project summary
+
+Breaking New Ground explores how soil moisture, texture, and density affect agricultural rover mobility. A browser-based 3D WebGL simulation combines terrain and vehicle modeling with a reproducible Python statistical study of 10,000 synthetic field scenarios. Interactive experiments compare wheel slip, energy consumption, and route-planning trade-offs, while a Jupyter notebook evaluates ordinary least squares and random forest predictions. The project illustrates how environmental data can inform autonomous equipment design and field-aware operational decisions.
+
+**Technologies:** Python, Jupyter, JavaScript, Three.js, WebGL, statistical modeling, and Dijkstra pathfinding.
+
+**Scope:** Independent educational simulation; results are modeled rather than commercial vehicle performance measurements.
+
 **Modeling Autonomous Agricultural Robot Performance Across Variable Soil Conditions**
 
 An interactive WebGL study of a fictional four-wheel orchard rover. The motivating question is how a change in soil water alters the tradeoff between a short route and a route with lower exposure to traction loss.
